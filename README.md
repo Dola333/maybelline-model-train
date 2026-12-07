@@ -2,7 +2,7 @@
 
 Object detection model that finds Maybelline products in photos.
 
-**Live demo:** [Try it on Hugging Face](https://maybelline-model-train-rebsxslccgervw6mbct9il.streamlit.app/)
+**Live demo:** [Try it on Streamlit](https://maybelline-model-train-rebsxslccgervw6mbct9il.streamlit.app/)
 
 ## About
 - Model: YOLO11n (Ultralytics), trained on a small self-collected dataset labeled in Roboflow
